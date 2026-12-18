@@ -1,4 +1,10 @@
-## v0.1.1 (Unreleased)
+## v0.2.1 (Released 2026-12-10)
+
+IMPROVEMENTS
+
+- tidy go.mod and go.sum to remove unused indirect dependencies
+
+## v0.2.0 (Released 2026-11-23)
 
 BUG FIXES
 
