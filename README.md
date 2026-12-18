@@ -18,11 +18,7 @@ This module requires **Go 1.23.1 or later**.
 go get github.com/moov-io/bertlv
 ```
 
-The tag mapping API (`BuildTagMap`, `FindFirst`, `Find`, `GetTagMapStats`) is on master and will be included in **v0.1.1**. It is not in the latest tag (v0.1.0). Until v0.1.1 is published, get those APIs with:
-
-```sh
-go get github.com/moov-io/bertlv@master
-```
+The tag mapping API (`BuildTagMap`, `FindFirst`, `Find`, `GetTagMapStats`) is available in v0.2.0 and later versions.
 
 ## Usage
 
@@ -121,6 +117,22 @@ Missing tags and unsupported field types are skipped without an error, so a succ
 See `ExampleUnmarshal` in [example_test.go](example_test.go).
 
 ```go
+data := []bertlv.TLV{
+	bertlv.NewComposite("6F",
+		bertlv.NewTag("84", []byte{0x32, 0x50, 0x41, 0x59, 0x2E, 0x53, 0x59, 0x53, 0x2E, 0x44, 0x44, 0x46, 0x30, 0x31}),
+		bertlv.NewComposite("A5",
+			bertlv.NewComposite("BF0C",
+				bertlv.NewComposite("61",
+					bertlv.NewTag("4F", []byte{0xA0, 0x00, 0x00, 0x00, 0x04, 0x10, 0x10}),
+					bertlv.NewTag("50", []byte{0x4D, 0x61, 0x73, 0x74, 0x65, 0x72, 0x63, 0x61, 0x72, 0x64}),
+				),
+			),
+		),
+	),
+	bertlv.NewTag("9F02", []byte{0x00, 0x00, 0x00, 0x00, 0x12, 0x34}),
+	bertlv.NewTag("5F2A", []byte{0x08, 0x40}),
+}
+
 var decoded struct {
 	FCI struct {
 		DFName      []byte `bertlv:"84"` // Dedicated File Name (not the AID; AID is tag 4F)
@@ -164,11 +176,7 @@ safeData := bertlv.CopyTags(originalData, "9F02", "9F1A")
 
 # BerTLV Performance Optimization: Tag Mapping
 
-The tag mapping API is on master and will ship in **v0.1.1**. It is not in v0.1.0. Until that tag is published:
-
-```sh
-go get github.com/moov-io/bertlv@master
-```
+The tag mapping API is available in v0.2.0 and later versions.
 
 This adds high-performance tag mapping for applications that look up many tags from the same TLV structure. Runnable examples are in [example_optimization_test.go](example_optimization_test.go) (`ExampleBuildTagMap`, `ExampleFindFirst`, `ExampleFind`).
 
