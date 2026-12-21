@@ -66,7 +66,13 @@ func Encode(tlvs []TLV) ([]byte, error) {
 	return encoded, nil
 }
 
+const maxDecodeDepth = 100
+
 func Decode(data []byte) ([]TLV, error) {
+	return decode(data, 0)
+}
+
+func decode(data []byte, depth int) ([]TLV, error) {
 	var tlvs []TLV
 
 	for len(data) > 0 {
@@ -102,7 +108,11 @@ func Decode(data []byte) ([]TLV, error) {
 
 		// if it's a composite, decode the TLVs recursively
 		if isConstructed(tag) {
-			decoded, err := Decode(value)
+			if depth >= maxDecodeDepth {
+				return nil, fmt.Errorf("composite nesting exceeds %d levels", maxDecodeDepth)
+			}
+
+			decoded, err := decode(value, depth+1)
 			if err != nil {
 				return nil, fmt.Errorf("decoding composite: %w", err)
 			}
