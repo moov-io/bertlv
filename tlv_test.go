@@ -429,6 +429,47 @@ func TestDecodeMalformedLengthDoesNotPanic(t *testing.T) {
 	}
 }
 
+func nestedComposites(depth int) []byte {
+	buf := make([]byte, 0, depth*6)
+	for i := 0; i < depth; i++ {
+		length := (depth - 1 - i) * 6
+		buf = append(buf, 0xE0, 0x84, byte(length>>24), byte(length>>16), byte(length>>8), byte(length))
+	}
+
+	return buf
+}
+
+func TestDecodeCompositeNestingLimit(t *testing.T) {
+	t.Run("100 nested composites decode", func(t *testing.T) {
+		tlvs, err := bertlv.Decode(nestedComposites(100))
+		require.NoError(t, err)
+
+		depth := 0
+		for current := tlvs; len(current) > 0; current = current[0].TLVs {
+			require.Len(t, current, 1)
+			require.Equal(t, "E0", current[0].Tag)
+			depth++
+		}
+		require.Equal(t, 100, depth)
+	})
+
+	t.Run("101 nested composites are rejected", func(t *testing.T) {
+		_, err := bertlv.Decode(nestedComposites(101))
+		require.ErrorContains(t, err, "composite nesting exceeds 100 levels")
+	})
+
+	t.Run("limit applies to composites inside a later sibling", func(t *testing.T) {
+		data := append([]byte{0x5A, 0x01, 0x00}, nestedComposites(101)...)
+		_, err := bertlv.Decode(data)
+		require.ErrorContains(t, err, "composite nesting exceeds 100 levels")
+	})
+
+	t.Run("millions of nested composites return an error instead of exhausting the stack", func(t *testing.T) {
+		_, err := bertlv.Decode(nestedComposites(2_000_000))
+		require.ErrorContains(t, err, "composite nesting exceeds 100 levels")
+	})
+}
+
 // FuzzDecode ensures Decode never panics on arbitrary input; returning an error
 // is the only acceptable failure mode for malformed data. Successful decodes
 // are round-tripped through Encode when possible.

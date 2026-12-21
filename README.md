@@ -72,7 +72,7 @@ func main() {
 
 ### Functions
 - **Encode**: The `bertlv.Encode` encodes TLV objects into a binary format.
-- **Decode**: The `bertlv.Decode` decodes a binary value back into TLV objects.
+- **Decode**: The `bertlv.Decode` decodes a binary value back into TLV objects. Composite tags nested more than 100 levels deep are rejected with an error.
 - **FindTagByPath**: The `bertlv.FindTagByPath` returns the first TLV object matching the specified path (e.g., "6F.A5.BF0C.61.50"). If the same tag appears more than once at a path step, only the first sibling is followed.
 - **FindFirstTag**: The `bertlv.FindFirstTag` returns the first TLV object matching the specified name (e.g., "A5"). It searches recursively, including siblings after an unmatched composite.
 - **PrettyPrint**: The `bertlv.PrettyPrint` visualizes the TLV structure in a readable format. Tags 5A (PAN) and 57 (Track 2) are masked. `CopyTags` and `Value` return the raw bytes; do not log those without filtering.
