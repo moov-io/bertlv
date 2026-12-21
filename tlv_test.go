@@ -498,6 +498,7 @@ func FuzzDecode(f *testing.F) {
 	// Common EMV tags
 	f.Add([]byte{0x9F, 0x02, 0x06, 0x00, 0x00, 0x00, 0x00, 0x12, 0x34})
 	f.Add([]byte{0x4F, 0x07, 0xA0, 0x00, 0x00, 0x00, 0x04, 0x10, 0x10})
+	f.Add([]byte{0x00, 0x9F, 0x02, 0x81, 0x01, 0x00, 0x00, 0xE0, 0x82, 0x00, 0x03, 0x5A, 0x01, 0x00})
 
 	f.Fuzz(func(t *testing.T, data []byte) {
 		if len(data) > 16*1024 {
@@ -511,10 +512,11 @@ func FuzzDecode(f *testing.F) {
 
 		// Round-trip: Encode then Decode again must not panic.
 		encoded, err := bertlv.Encode(tlvs)
-		if err != nil {
-			return
-		}
-		_, _ = bertlv.Decode(encoded)
+		require.NoError(t, err)
+
+		decoded, err := bertlv.Decode(encoded)
+		require.NoError(t, err)
+		require.Equal(t, tlvs, decoded)
 
 		_ = bertlv.BuildTagMap(tlvs)
 		_, _ = bertlv.FindFirstTag(tlvs, "4F")
