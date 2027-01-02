@@ -1,462 +1,8 @@
 window.BENCHMARK_DATA = {
-  "lastUpdate": 1798809663762,
+  "lastUpdate": 1798890806407,
   "repoUrl": "https://github.com/moov-io/bertlv",
   "entries": {
     "moov-io/bertlv": [
-      {
-        "commit": {
-          "author": {
-            "name": "renovate[bot]",
-            "username": "renovate[bot]",
-            "email": "29139614+renovate[bot]@users.noreply.github.com"
-          },
-          "committer": {
-            "name": "GitHub",
-            "username": "web-flow",
-            "email": "noreply@github.com"
-          },
-          "id": "86ea4f537db746a2af4f8c0eda501f0fa0f72205",
-          "message": "chore(deps): update github/codeql-action action to v4.38.2 (#37)\n\nCo-authored-by: renovate[bot] <29139614+renovate[bot]@users.noreply.github.com>",
-          "timestamp": "2026-09-25T13:51:22Z",
-          "url": "https://github.com/moov-io/bertlv/commit/86ea4f537db746a2af4f8c0eda501f0fa0f72205"
-        },
-        "date": 1791286590371,
-        "tool": "go",
-        "benches": [
-          {
-            "name": "BenchmarkFindFirstTag_Single",
-            "value": 17.08,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "67326650 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Single - ns/op",
-            "value": 17.08,
-            "unit": "ns/op",
-            "extra": "67326650 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Single - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "67326650 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Single - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "67326650 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Multiple",
-            "value": 158.3,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "7579082 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Multiple - ns/op",
-            "value": 158.3,
-            "unit": "ns/op",
-            "extra": "7579082 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Multiple - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "7579082 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkFindFirstTag_Multiple - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "7579082 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkBuildTagMap",
-            "value": 698.1,
-            "unit": "ns/op\t    1368 B/op\t      13 allocs/op",
-            "extra": "1718544 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkBuildTagMap - ns/op",
-            "value": 698.1,
-            "unit": "ns/op",
-            "extra": "1718544 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkBuildTagMap - B/op",
-            "value": 1368,
-            "unit": "B/op",
-            "extra": "1718544 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkBuildTagMap - allocs/op",
-            "value": 13,
-            "unit": "allocs/op",
-            "extra": "1718544 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Single",
-            "value": 11.34,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "100000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Single - ns/op",
-            "value": 11.34,
-            "unit": "ns/op",
-            "extra": "100000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Single - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "100000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Single - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "100000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Multiple",
-            "value": 57.57,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "20703045 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Multiple - ns/op",
-            "value": 57.57,
-            "unit": "ns/op",
-            "extra": "20703045 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Multiple - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "20703045 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkTagMapLookup_Multiple - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "20703045 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_FindFirstTag",
-            "value": 194.7,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "6118628 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_FindFirstTag - ns/op",
-            "value": 194.7,
-            "unit": "ns/op",
-            "extra": "6118628 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_FindFirstTag - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "6118628 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_FindFirstTag - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "6118628 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMap",
-            "value": 800.2,
-            "unit": "ns/op\t    1368 B/op\t      13 allocs/op",
-            "extra": "1527037 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMap - ns/op",
-            "value": 800.2,
-            "unit": "ns/op",
-            "extra": "1527037 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMap - B/op",
-            "value": 1368,
-            "unit": "B/op",
-            "extra": "1527037 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMap - allocs/op",
-            "value": 13,
-            "unit": "allocs/op",
-            "extra": "1527037 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMapReused",
-            "value": 80.37,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "14966066 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMapReused - ns/op",
-            "value": 80.37,
-            "unit": "ns/op",
-            "extra": "14966066 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMapReused - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "14966066 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCompleteWorkflow_TagMapReused - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "14966066 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_FindFirstTag",
-            "value": 47.75,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "25188409 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_FindFirstTag - ns/op",
-            "value": 47.75,
-            "unit": "ns/op",
-            "extra": "25188409 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_FindFirstTag - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "25188409 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_FindFirstTag - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "25188409 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_TagMap",
-            "value": 692.6,
-            "unit": "ns/op\t    1368 B/op\t      13 allocs/op",
-            "extra": "1718222 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_TagMap - ns/op",
-            "value": 692.6,
-            "unit": "ns/op",
-            "extra": "1718222 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_TagMap - B/op",
-            "value": 1368,
-            "unit": "B/op",
-            "extra": "1718222 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkNestedStructures_TagMap - allocs/op",
-            "value": 13,
-            "unit": "allocs/op",
-            "extra": "1718222 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_BuildTagMap",
-            "value": 701.6,
-            "unit": "ns/op\t    1368 B/op\t      13 allocs/op",
-            "extra": "1752427 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_BuildTagMap - ns/op",
-            "value": 701.6,
-            "unit": "ns/op",
-            "extra": "1752427 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_BuildTagMap - B/op",
-            "value": 1368,
-            "unit": "B/op",
-            "extra": "1752427 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_BuildTagMap - allocs/op",
-            "value": 13,
-            "unit": "allocs/op",
-            "extra": "1752427 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_FindFirstTag",
-            "value": 47.68,
-            "unit": "ns/op\t       0 B/op\t       0 allocs/op",
-            "extra": "25163317 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_FindFirstTag - ns/op",
-            "value": 47.68,
-            "unit": "ns/op",
-            "extra": "25163317 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_FindFirstTag - B/op",
-            "value": 0,
-            "unit": "B/op",
-            "extra": "25163317 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkMemoryUsage_FindFirstTag - allocs/op",
-            "value": 0,
-            "unit": "allocs/op",
-            "extra": "25163317 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/No_tags_matched",
-            "value": 225,
-            "unit": "ns/op\t     128 B/op\t       1 allocs/op",
-            "extra": "5316120 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/No_tags_matched - ns/op",
-            "value": 225,
-            "unit": "ns/op",
-            "extra": "5316120 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/No_tags_matched - B/op",
-            "value": 128,
-            "unit": "B/op",
-            "extra": "5316120 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/No_tags_matched - allocs/op",
-            "value": 1,
-            "unit": "allocs/op",
-            "extra": "5316120 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/One_flat_tag_matched",
-            "value": 224.4,
-            "unit": "ns/op\t      72 B/op\t       2 allocs/op",
-            "extra": "5363718 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/One_flat_tag_matched - ns/op",
-            "value": 224.4,
-            "unit": "ns/op",
-            "extra": "5363718 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/One_flat_tag_matched - B/op",
-            "value": 72,
-            "unit": "B/op",
-            "extra": "5363718 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/One_flat_tag_matched - allocs/op",
-            "value": 2,
-            "unit": "allocs/op",
-            "extra": "5363718 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched",
-            "value": 349.9,
-            "unit": "ns/op\t     296 B/op\t       5 allocs/op",
-            "extra": "3433863 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched - ns/op",
-            "value": 349.9,
-            "unit": "ns/op",
-            "extra": "3433863 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched - B/op",
-            "value": 296,
-            "unit": "B/op",
-            "extra": "3433863 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched - allocs/op",
-            "value": 5,
-            "unit": "allocs/op",
-            "extra": "3433863 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Nested_composite_tag_matched",
-            "value": 479.9,
-            "unit": "ns/op\t     552 B/op\t       9 allocs/op",
-            "extra": "2475212 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Nested_composite_tag_matched - ns/op",
-            "value": 479.9,
-            "unit": "ns/op",
-            "extra": "2475212 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Nested_composite_tag_matched - B/op",
-            "value": 552,
-            "unit": "B/op",
-            "extra": "2475212 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Nested_composite_tag_matched - allocs/op",
-            "value": 9,
-            "unit": "allocs/op",
-            "extra": "2475212 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags",
-            "value": 639.7,
-            "unit": "ns/op\t     776 B/op\t      12 allocs/op",
-            "extra": "1988079 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags - ns/op",
-            "value": 639.7,
-            "unit": "ns/op",
-            "extra": "1988079 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags - B/op",
-            "value": 776,
-            "unit": "B/op",
-            "extra": "1988079 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags - allocs/op",
-            "value": 12,
-            "unit": "allocs/op",
-            "extra": "1988079 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/All_tags_matched",
-            "value": 1045,
-            "unit": "ns/op\t    1712 B/op\t      21 allocs/op",
-            "extra": "1000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/All_tags_matched - ns/op",
-            "value": 1045,
-            "unit": "ns/op",
-            "extra": "1000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/All_tags_matched - B/op",
-            "value": 1712,
-            "unit": "B/op",
-            "extra": "1000000 times\n4 procs"
-          },
-          {
-            "name": "BenchmarkCopyTags/All_tags_matched - allocs/op",
-            "value": 21,
-            "unit": "allocs/op",
-            "extra": "1000000 times\n4 procs"
-          }
-        ]
-      },
       {
         "commit": {
           "author": {
@@ -40860,6 +40406,460 @@ window.BENCHMARK_DATA = {
             "value": 21,
             "unit": "allocs/op",
             "extra": "1644514 times\n2 procs"
+          }
+        ]
+      },
+      {
+        "commit": {
+          "author": {
+            "name": "dependabot[bot]",
+            "username": "dependabot[bot]",
+            "email": "49699333+dependabot[bot]@users.noreply.github.com"
+          },
+          "committer": {
+            "name": "GitHub",
+            "username": "web-flow",
+            "email": "noreply@github.com"
+          },
+          "id": "0a1bb2be91ec1826d9f31ed0a7304e0b10c282ec",
+          "message": "build(deps): bump the github-actions group with 2 updates (#54)\n\nBumps the github-actions group with 2 updates: [github/codeql-action/init](https://github.com/github/codeql-action) and [github/codeql-action/analyze](https://github.com/github/codeql-action).\n\n\nUpdates `github/codeql-action/init` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\nUpdates `github/codeql-action/analyze` from 4.39.6 to 4.39.7\n- [Release notes](https://github.com/github/codeql-action/releases)\n- [Changelog](https://github.com/github/codeql-action/blob/main/CHANGELOG.md)\n- [Commits](https://github.com/github/codeql-action/compare/819595899d1cfe1cc8699600736abce75d59edb3...536ab0cf61cdc964bbc218ac93b5274e7c297b2c)\n\n---\nupdated-dependencies:\n- dependency-name: github/codeql-action/init\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: github-actions\n- dependency-name: github/codeql-action/analyze\n  dependency-version: 4.39.7\n  dependency-type: direct:production\n  update-type: version-update:semver-patch\n  dependency-group: github-actions\n...\n\nSigned-off-by: dependabot[bot] <support@github.com>\nCo-authored-by: dependabot[bot] <49699333+dependabot[bot]@users.noreply.github.com>",
+          "timestamp": "2026-12-28T12:19:06Z",
+          "url": "https://github.com/moov-io/bertlv/commit/0a1bb2be91ec1826d9f31ed0a7304e0b10c282ec"
+        },
+        "date": 1798890805098,
+        "tool": "go",
+        "benches": [
+          {
+            "name": "BenchmarkFindFirstTag_Single",
+            "value": 15.41,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "77712470 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Single - ns/op",
+            "value": 15.41,
+            "unit": "ns/op",
+            "extra": "77712470 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Single - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "77712470 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Single - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "77712470 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Multiple",
+            "value": 139.05,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "8663266 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Multiple - ns/op",
+            "value": 139.05,
+            "unit": "ns/op",
+            "extra": "8663266 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Multiple - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "8663266 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkFindFirstTag_Multiple - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "8663266 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkBuildTagMap",
+            "value": 708.95,
+            "unit": "ns/op\t1368 B/op\t13 allocs/op",
+            "extra": "1707628 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkBuildTagMap - ns/op",
+            "value": 708.95,
+            "unit": "ns/op",
+            "extra": "1707628 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkBuildTagMap - B/op",
+            "value": 1368,
+            "unit": "B/op",
+            "extra": "1707628 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkBuildTagMap - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1707628 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Single",
+            "value": 9.278,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "129360780 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Single - ns/op",
+            "value": 9.278,
+            "unit": "ns/op",
+            "extra": "129360780 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Single - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "129360780 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Single - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "129360780 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Multiple",
+            "value": 49.87,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "23961016 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Multiple - ns/op",
+            "value": 49.87,
+            "unit": "ns/op",
+            "extra": "23961016 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Multiple - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "23961016 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkTagMapLookup_Multiple - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "23961016 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_FindFirstTag",
+            "value": 174.7,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "6868546 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_FindFirstTag - ns/op",
+            "value": 174.7,
+            "unit": "ns/op",
+            "extra": "6868546 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_FindFirstTag - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "6868546 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_FindFirstTag - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "6868546 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMap",
+            "value": 778.1,
+            "unit": "ns/op\t1368 B/op\t13 allocs/op",
+            "extra": "1537771 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMap - ns/op",
+            "value": 778.1,
+            "unit": "ns/op",
+            "extra": "1537771 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMap - B/op",
+            "value": 1368,
+            "unit": "B/op",
+            "extra": "1537771 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMap - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1537771 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMapReused",
+            "value": 68.665,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "17527516 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMapReused - ns/op",
+            "value": 68.665,
+            "unit": "ns/op",
+            "extra": "17527516 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMapReused - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "17527516 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCompleteWorkflow_TagMapReused - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "17527516 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_FindFirstTag",
+            "value": 33.76,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "36996315 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_FindFirstTag - ns/op",
+            "value": 33.76,
+            "unit": "ns/op",
+            "extra": "36996315 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_FindFirstTag - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "36996315 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_FindFirstTag - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "36996315 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_TagMap",
+            "value": 724.3,
+            "unit": "ns/op\t1368 B/op\t13 allocs/op",
+            "extra": "1651393 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_TagMap - ns/op",
+            "value": 724.3,
+            "unit": "ns/op",
+            "extra": "1651393 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_TagMap - B/op",
+            "value": 1368,
+            "unit": "B/op",
+            "extra": "1651393 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkNestedStructures_TagMap - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1651393 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_BuildTagMap",
+            "value": 698.25,
+            "unit": "ns/op\t1368 B/op\t13 allocs/op",
+            "extra": "1740530 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_BuildTagMap - ns/op",
+            "value": 698.25,
+            "unit": "ns/op",
+            "extra": "1740530 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_BuildTagMap - B/op",
+            "value": 1368,
+            "unit": "B/op",
+            "extra": "1740530 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_BuildTagMap - allocs/op",
+            "value": 13,
+            "unit": "allocs/op",
+            "extra": "1740530 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_FindFirstTag",
+            "value": 32.535,
+            "unit": "ns/op\t0 B/op\t0 allocs/op",
+            "extra": "36988087 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_FindFirstTag - ns/op",
+            "value": 32.535,
+            "unit": "ns/op",
+            "extra": "36988087 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_FindFirstTag - B/op",
+            "value": 0,
+            "unit": "B/op",
+            "extra": "36988087 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkMemoryUsage_FindFirstTag - allocs/op",
+            "value": 0,
+            "unit": "allocs/op",
+            "extra": "36988087 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/No_tags_matched",
+            "value": 226.5,
+            "unit": "ns/op\t128 B/op\t1 allocs/op",
+            "extra": "5265318 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/No_tags_matched - ns/op",
+            "value": 226.5,
+            "unit": "ns/op",
+            "extra": "5265318 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/No_tags_matched - B/op",
+            "value": 128,
+            "unit": "B/op",
+            "extra": "5265318 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/No_tags_matched - allocs/op",
+            "value": 1,
+            "unit": "allocs/op",
+            "extra": "5265318 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/One_flat_tag_matched",
+            "value": 206.6,
+            "unit": "ns/op\t72 B/op\t2 allocs/op",
+            "extra": "5810008 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/One_flat_tag_matched - ns/op",
+            "value": 206.6,
+            "unit": "ns/op",
+            "extra": "5810008 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/One_flat_tag_matched - B/op",
+            "value": 72,
+            "unit": "B/op",
+            "extra": "5810008 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/One_flat_tag_matched - allocs/op",
+            "value": 2,
+            "unit": "allocs/op",
+            "extra": "5810008 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched",
+            "value": 338.2,
+            "unit": "ns/op\t296 B/op\t5 allocs/op",
+            "extra": "3596130 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched - ns/op",
+            "value": 338.2,
+            "unit": "ns/op",
+            "extra": "3596130 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched - B/op",
+            "value": 296,
+            "unit": "B/op",
+            "extra": "3596130 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Multiple_flat_tags_matched - allocs/op",
+            "value": 5,
+            "unit": "allocs/op",
+            "extra": "3596130 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Nested_composite_tag_matched",
+            "value": 466.2,
+            "unit": "ns/op\t552 B/op\t9 allocs/op",
+            "extra": "2610583 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Nested_composite_tag_matched - ns/op",
+            "value": 466.2,
+            "unit": "ns/op",
+            "extra": "2610583 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Nested_composite_tag_matched - B/op",
+            "value": 552,
+            "unit": "B/op",
+            "extra": "2610583 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Nested_composite_tag_matched - allocs/op",
+            "value": 9,
+            "unit": "allocs/op",
+            "extra": "2610583 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags",
+            "value": 596.95,
+            "unit": "ns/op\t776 B/op\t12 allocs/op",
+            "extra": "1983619 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags - ns/op",
+            "value": 596.95,
+            "unit": "ns/op",
+            "extra": "1983619 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags - B/op",
+            "value": 776,
+            "unit": "B/op",
+            "extra": "1983619 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/Mix_of_flat_and_nested_tags - allocs/op",
+            "value": 12,
+            "unit": "allocs/op",
+            "extra": "1983619 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/All_tags_matched",
+            "value": 1072.5,
+            "unit": "ns/op\t1712 B/op\t21 allocs/op",
+            "extra": "1000000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/All_tags_matched - ns/op",
+            "value": 1072.5,
+            "unit": "ns/op",
+            "extra": "1000000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/All_tags_matched - B/op",
+            "value": 1712,
+            "unit": "B/op",
+            "extra": "1000000 times\n2 procs"
+          },
+          {
+            "name": "BenchmarkCopyTags/All_tags_matched - allocs/op",
+            "value": 21,
+            "unit": "allocs/op",
+            "extra": "1000000 times\n2 procs"
           }
         ]
       }
